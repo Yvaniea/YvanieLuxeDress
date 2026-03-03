@@ -1,0 +1,93 @@
+.glass-card {
+  position: relative;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  border-radius: 25px;
+  text-align: center;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.glass-card:hover {
+  transform: translateY(-12px);
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(197, 160, 89, 0.5);
+}
+
+.badge-new {
+  position: absolute;
+  top: 15px; right: 15px;
+  background: #c5a059;
+  color: #000;
+  font-size: 8px;
+  font-weight: 900;
+  padding: 4px 10px;
+  border-radius: 50px;
+  text-transform: uppercase;
+  z-index: 5;
+}
+
+.image-box {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  border-radius: 18px;
+  overflow: hidden;
+  margin-bottom: 20px;
+  background: rgba(0,0,0,0.2);
+}
+
+.image-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.glass-card:hover .image-box img {
+  transform: scale(1.1);
+}
+
+.brand-tag {
+  font-size: 9px;
+  letter-spacing: 3px;
+  color: #c5a059;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.dress-name {
+  font-family: 'Playfair Display', serif;
+  color: #fff;
+  font-size: 1.2rem;
+  margin: 10px 0;
+}
+
+.dress-price {
+  color: #fff;
+  font-weight: 300;
+  font-size: 1rem;
+  margin-bottom: 20px;
+  opacity: 0.8;
+}
+
+.add-cart-btn {
+  width: 100%;
+  background: transparent;
+  color: #fff;
+  border: 1px solid rgba(255,255,255,0.2);
+  padding: 12px;
+  border-radius: 12px;
+  font-size: 10px;
+  letter-spacing: 2px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.add-cart-btn:hover {
+  background: #fff;
+  color: #000;
+  border-color: #fff;
+}

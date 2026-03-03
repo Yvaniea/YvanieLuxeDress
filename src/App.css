@@ -1,0 +1,49 @@
+/* I-reset ang default margin para mawala ang puting border sa gilid */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.App {
+  text-align: center;
+  /* Ginawang match sa Luxe theme para walang puting gap sa scroll */
+  background-color: #050505; 
+  min-height: 100vh;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+.App-header {
+  /* Pinalitan ang #282c34 ng #050505 para pantay sa Hero at CardList */
+  background-color: #050505;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+/* Logo at Animations (Keep as is) */
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-link {
+  color: #c5a059; /* Pinalitan ng Gold para terno sa Luxe theme */
+  text-decoration: none;
+}
+
+@keyframes App-logo-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
